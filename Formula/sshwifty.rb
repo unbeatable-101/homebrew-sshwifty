@@ -7,6 +7,7 @@ class Sshwifty < Formula
     revision: "bacd26c8280cc55fabdf0a89e96515073020d41b"
   license "AGPL-3.0-or-later"
   deprecate! date: "2026-12-01", because: "is no longer maintained on this tap; this tap has been retired due to me no longer using the software. Please see https://github.com/nirui/sshwifty for future downloads"
+  disable! date: "2027-01-30", because: "is no longer maintained on this tap; this tap has been retired due to me no longer using the software. Please see https://github.com/nirui/sshwifty for future downloads"
 
   livecheck do
     skip "Beta-only upstream; livecheck disabled for tap"
