@@ -1,3 +1,4 @@
+# THIS TAP IS NO LONGER MAINTAINED, SEE https://github.com/nirui/sshwifty FOR THE LATEST DOWNLOADS
 # Unbeatable-101 Sshwifty
 
 ## How do I install these formulae?
